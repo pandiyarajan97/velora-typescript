@@ -1,0 +1,31 @@
+{
+  "name": "velora-typescript",
+  "version": "1.0.0",
+  "description": "Velora TypeScript — An enterprise-grade, Laravel-inspired & FastAPI-typed full-stack Node.js TypeScript framework with zero external runtime dependencies.",
+  "type": "module",
+  "main": "./dist/framework/index.js",
+  "bin": {
+    "craft": "./dist/craft.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "start": "npm run build && node dist/craft.js serve",
+    "craft": "npm run build --silent && node dist/craft.js",
+    "test": "npm run build --silent && node --test dist/tests/**/*.test.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "keywords": [
+    "typescript",
+    "nodejs",
+    "laravel",
+    "fastapi",
+    "openapi",
+    "mvc",
+    "eloquent",
+    "framework"
+  ],
+  "license": "MIT"
+}
